@@ -1,13 +1,113 @@
 <template>
-  <div class="container-fluid my-5">
-    <div class="d-flex justify-content-center">
+  <div class="container-fluid pt-4 position-relative">
+    <IconList data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample"
+      class="position-absolute d-md-none bg-laranja rounded text-light top-0 end-0 me-5 mt-2" width="2rem"
+      height="2rem" />
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+          <img src="@/assets/IG_BSB_H.svg">
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <div class="accordion" id="accordionPanelsStayOpenExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                aria-controls="panelsStayOpen-collapseOne">
+                Quer fazer um pedido de oração?
+              </button>
+            </h2>
+            <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+              <div class="accordion-body">
+                <div class="d-flex align-items-center">
+                  <img src="@/assets/QR_CODE_RD.webp" alt="QR Code" class="rounded" width="125rem" height="125rem">
+                  <div class="ms-3">
+                    <div>Clique <a href="https://wa.me/556191332389" class="link-offset-2" target="_blank">AQUI</a>
+                      ou acesse pelo QRCode ao lado e faça</div>
+                    <div>uma breve descrição sobre sua necessidade de oração.</div>
+                    <div>Se desejar, entraremos em contato para mais um suporte espiritual mais particularizado</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                aria-controls="panelsStayOpen-collapseTwo">
+                Você quer ser um missionário?
+              </button>
+            </h2>
+            <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <div class="d-flex align-items-center">
+                  <img src="@/assets/QR_CODE_CEAPE.webp" alt="QR Code" class="rounded" width="125rem" height="125rem">
+                  <div class="ms-3">
+                    Clique <a href="https://wa.me/556198181449" class="link-offset-2" target="_blank">AQUI</a>
+                    ou acesse pelo QRCode ao lado e compartilhe conosco se Deus tem colocado em seu coração o
+                    desejo de ser missionário. Caso deseje, entraremos em contato para caminhar com você e oferecer um
+                    suporte mais próximo nesse
+                    chamado.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
+                aria-controls="panelsStayOpen-collapseThree">
+                Cremos que
+              </button>
+            </h2>
+            <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <div class="p-2">
+                  Reunimo-nos sob o princípio de 1 Coríntios 1:2. Onde todos os santos daquele lugar, ou seja, aqueles
+                  que
+                  creram no nome de Jesus constituem a igreja naquela cidade.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#panelsStayOpen-collapseFuor" aria-expanded="false"
+                aria-controls="panelsStayOpen-collapseFuor">
+                Conheça também
+              </button>
+            </h2>
+            <div id="panelsStayOpen-collapseFuor" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <div class="p-2">
+                  Conheça também
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="d-flex justify-content-center mb-4 mt-2">
       <img src="@/assets/IG_BSB_H.svg">
     </div>
-    <div class="row justify-content-center my-4">
+
+    <div class="row d-none d-md-flex justify-content-center">
       <div class="col-10 bg-laranja position-relative nav-navigation d-flex justify-content-around p-2">
 
         <div class="site-navigation">
-          <div style="cursor: pointer;">Quer fazer um pedido de oração?</div>
+          <div class="user-select-none" style="cursor: pointer;">Quer fazer um pedido de oração?</div>
           <div class="sub bg-laranja rounded-bottom">
             <div class="d-flex align-items-center">
               <img src="@/assets/QR_CODE_RD.webp" alt="QR Code" class="rounded" width="125rem" height="125rem">
@@ -23,7 +123,7 @@
         </div>
 
         <div class="site-navigation">
-          <div style="cursor: pointer;">Você quer ser um missionário?</div>
+          <div class="user-select-none" style="cursor: pointer;">Você quer ser um missionário?</div>
           <div class="sub bg-laranja rounded-bottom">
             <div class="d-flex align-items-center">
               <img src="@/assets/QR_CODE_CEAPE.webp" alt="QR Code" class="rounded" width="125rem" height="125rem">
@@ -39,7 +139,7 @@
         </div>
 
         <div class="site-navigation">
-          <div style="cursor: pointer;">Cremos que</div>
+          <div class="user-select-none" style="cursor: pointer;">Cremos que</div>
           <div class="sub bg-laranja rounded-bottom">
             <div class="p-3">
               Reunimo-nos sob o princípio de 1 Coríntios 1:2. Onde todos os santos daquele lugar, ou seja, aqueles que
@@ -49,7 +149,7 @@
         </div>
 
         <div class="site-navigation">
-          <div style="cursor: pointer;">Conheça também</div>
+          <div class="user-select-none" style="cursor: pointer;">Conheça também</div>
           <div class="sub bg-laranja rounded-bottom">
             <div class="p-2">
               Conheça também
@@ -59,39 +159,41 @@
       </div>
     </div>
 
-    <div class="row justify-content-center">
-      <div class="col-7">
+    <div class="row justify-content-center mt-4">
+      <div class="col-11 col-md-7">
         <Banner titulo="REUNIÕES" class_img="w-100"
           conteudo="Acontecem todos os finais de semana, com início às 19h30 aos sábados e às 9h30 aos domingos." />
       </div>
-      <div class="col-3">
+      <div class="col-11 col-md-3">
         <Banner v-for="value in [1, 2]" :key="value" titulo="AGENDA ESPECIAL" class_img="w-100"
           conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
       </div>
     </div>
     <div class="row justify-content-center mt-4">
-      <div class="col-10">
-        <div class="d-flex justify-content-around">
-          <Banner v-for="value in [1, 2, 3]" :key="value" titulo="AGENDA ESPECIAL" class_img="w-100" class="px-3"
+      <div class="col-11 col-md-10">
+        <div class="d-md-flex justify-content-around">
+          <Banner v-for="value in [1, 2, 3]" :key="value" titulo="AGENDA ESPECIAL" class_img="w-100" class="px-md-3"
             conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
         </div>
       </div>
     </div>
     <div class="row justify-content-center mt-4">
-      <div class="col-10 p-3 rounded-5" style="background-color: #082d50 !important;">
+      <div class="col-11 col-md-10 p-3 rounded-5" style="background-color: #082d50 !important;">
         <a href="https://www.institutovidaparatodos.org.br"
-          class="link-underline link-underline-opacity-0 d-flex hstack justify-content-evenly bold fs-5" target="_blank"
-          rel="noopener noreferrer">
-          <img src="@/assets/ivpt.webp" alt="...">
-          <span style="color: #66dae8;">Saiba mais sobre a obra do Senhor em toda a Terra</span>
+          class="link-underline link-underline-opacity-0 align-items-center d-md-flex justify-content-evenly bold fs-5"
+          target="_blank" rel="noopener noreferrer">
+          <img class="d-block m-auto" src="@/assets/ivpt.webp" alt="...">
+          <span class="d-block text-center mt-1 mt-md-0" style="color: #66dae8;">Saiba mais sobre a obra do Senhor em
+            toda a
+            Terra</span>
         </a>
       </div>
     </div>
     <div class="row justify-content-center mt-4 py-3" style="background-color: #324e9c;">
-      <div class="col-10">
-        <div class="d-flex justify-content-evenly w-100 text-light">
-          <div class="w-50 d-flex align-items-center">
-            <img src="@/assets/QR_CODE_RD.webp" class="rounded ms-5 box" width="125rem" height="125rem">
+      <div class="col-11 col-md-10">
+        <div class="d-block m-auto d-md-flex justify-content-evenly w-100 text-light">
+          <div class="w-md-50 d-flex align-items-center">
+            <img src="@/assets/QR_CODE_RD.webp" class="rounded ms-md-5 box" width="125rem" height="125rem">
             <div class="align-content-center ms-4">
               <div class="bold fs-5">Ofertas:</div>
               <div class="fs-oferta"><span class="bold">Instituição:</span> 403 - Banco Cora SCFI</div>
@@ -101,13 +203,13 @@
             </div>
           </div>
 
-          <div class="container-linha mx-5">
+          <div class="d-none d-md-flex container-linha mx-5">
             <div class="linha-vertical"></div>
           </div>
 
-          <div class="w-50 d-flex align-items-center">
+          <div class="w-md-50 mt-4 mt-md-0 d-flex align-items-center">
             <img src="@/assets/IG_BSB_PB_V.svg" width="150rem">
-            <div class="ps-5 lh-sm">
+            <div class="ps-3 ps-md-5 lh-sm">
               <div>
                 SGAS 607 Conj. C, Mód. 48, AV L2 sul
                 Asa sul - Brasília - DF / Cep: 70200-670
@@ -137,6 +239,7 @@
 <script setup lang="ts">
 import Banner from '@/components/Banner.vue';
 import IconInstagram from '@/components/icons/iconInstagram.vue';
+import IconList from '@/components/icons/iconList.vue';
 import IconYoutube from '@/components/icons/iconYoutube.vue';
 </script>
 
