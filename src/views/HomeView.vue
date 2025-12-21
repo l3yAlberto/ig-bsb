@@ -1,0 +1,232 @@
+<template>
+  <div class="container-fluid my-5">
+    <div class="d-flex justify-content-center">
+      <img src="@/assets/IG_BSB_H.svg">
+    </div>
+    <div class="row justify-content-center my-4">
+      <div class="col-10 bg-laranja position-relative nav-navigation d-flex justify-content-around p-2">
+
+        <div class="site-navigation">
+          <div style="cursor: pointer;">Quer fazer um pedido de oração?</div>
+          <div class="sub bg-laranja rounded-bottom">
+            <div class="d-flex align-items-center">
+              <img src="@/assets/QR_CODE_RD.webp" alt="QR Code" class="rounded" width="125rem" height="125rem">
+              <div class="ms-3">
+                <div>Clique <a href="https://wa.me/556191332389" class="link-light link-offset-2"
+                    target="_blank">AQUI</a>
+                  ou acesse pelo QRCode ao lado e faça</div>
+                <div>uma breve descrição sobre sua necessidade de oração.</div>
+                <div>Se desejar, entraremos em contato para mais um suporte espiritual mais particularizado</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="site-navigation">
+          <div style="cursor: pointer;">Você quer ser um missionário?</div>
+          <div class="sub bg-laranja rounded-bottom">
+            <div class="d-flex align-items-center">
+              <img src="@/assets/QR_CODE_CEAPE.webp" alt="QR Code" class="rounded" width="125rem" height="125rem">
+              <div class="ms-3">
+                Clique <a href="https://wa.me/556198181449" class="link-light link-offset-2" target="_blank">AQUI</a>
+                ou acesse pelo QRCode ao lado e compartilhe conosco se Deus tem colocado em seu coração o
+                desejo de ser missionário. Caso deseje, entraremos em contato para caminhar com você e oferecer um
+                suporte mais próximo nesse
+                chamado.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="site-navigation">
+          <div style="cursor: pointer;">Cremos que</div>
+          <div class="sub bg-laranja rounded-bottom">
+            <div class="p-3">
+              Reunimo-nos sob o princípio de 1 Coríntios 1:2. Onde todos os santos daquele lugar, ou seja, aqueles que
+              creram no nome de Jesus constituem a igreja naquela cidade.
+            </div>
+          </div>
+        </div>
+
+        <div class="site-navigation">
+          <div style="cursor: pointer;">Conheça também</div>
+          <div class="sub bg-laranja rounded-bottom">
+            <div class="p-2">
+              Conheça também
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-7">
+        <Banner titulo="REUNIÕES" class_img="w-100"
+          conteudo="Acontecem todos os finais de semana, com início às 19h30 aos sábados e às 9h30 aos domingos." />
+      </div>
+      <div class="col-3">
+        <Banner v-for="value in [1, 2]" :key="value" titulo="AGENDA ESPECIAL" class_img="w-100"
+          conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
+      </div>
+    </div>
+    <div class="row justify-content-center mt-4">
+      <div class="col-10">
+        <div class="d-flex justify-content-around">
+          <Banner v-for="value in [1, 2, 3]" :key="value" titulo="AGENDA ESPECIAL" class_img="w-100" class="px-3"
+            conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-center mt-4">
+      <div class="col-10 p-3 rounded-5" style="background-color: #082d50 !important;">
+        <a href="https://www.institutovidaparatodos.org.br"
+          class="link-underline link-underline-opacity-0 d-flex hstack justify-content-evenly bold fs-5" target="_blank"
+          rel="noopener noreferrer">
+          <img src="@/assets/ivpt.webp" alt="...">
+          <span style="color: #66dae8;">Saiba mais sobre a obra do Senhor em toda a Terra</span>
+        </a>
+      </div>
+    </div>
+    <div class="row justify-content-center mt-4 py-3" style="background-color: #324e9c;">
+      <div class="col-10">
+        <div class="d-flex justify-content-evenly w-100 text-light">
+          <div class="w-50 d-flex align-items-center">
+            <img src="@/assets/QR_CODE_RD.webp" class="rounded ms-5 box" width="125rem" height="125rem">
+            <div class="align-content-center ms-4">
+              <div class="bold fs-5">Ofertas:</div>
+              <div class="fs-oferta"><span class="bold">Instituição:</span> 403 - Banco Cora SCFI</div>
+              <div class="fs-oferta"><span class="bold">Agência:</span> 0001 <span class="bold">Conta:</span> 2576975-5
+              </div>
+              <div class="fs-oferta"><span class="bold">Chave PIX:</span> ofertas.igrejaembsb@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="container-linha mx-5">
+            <div class="linha-vertical"></div>
+          </div>
+
+          <div class="w-50 d-flex align-items-center">
+            <img src="@/assets/IG_BSB_PB_V.svg" width="150rem">
+            <div class="ps-5 lh-sm">
+              <div>
+                SGAS 607 Conj. C, Mód. 48, AV L2 sul
+                Asa sul - Brasília - DF / Cep: 70200-670
+              </div>
+              <div>Fone 3242-4564 / 98412-7970</div>
+              <div class="py-1">Contatos disponíveis de segunda a sexta de 08 às 18h</div>
+              <div class="d-flex justify-content-center align-items-center">
+                <div class="bg-light d-inline-flex rd-color rounded-4 p-1 px-2">
+                  <a href="https://www.youtube.com/@IgrejaemBrasilia1" target="_blank"
+                    class="text-decoration-none align-content-center me-3">
+                    <IconYoutube width="2rem" height="2rem" />
+                  </a>
+                  <a href="https://www.youtube.com/@IgrejaemBrasilia1" target="_blank"
+                    class="text-decoration-none align-content-center">
+                    <IconInstagram width="1.5rem" height="1.5rem" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import Banner from '@/components/Banner.vue';
+import IconInstagram from '@/components/icons/iconInstagram.vue';
+import IconYoutube from '@/components/icons/iconYoutube.vue';
+</script>
+
+<style>
+.line {
+  width: 1px;
+  height: 75%;
+  background: #ccc;
+}
+
+.img {
+  object-fit: cover;
+}
+
+.site-navigation>.sub {
+  position: absolute;
+  z-index: 2;
+  top: 100%;
+  left: 0;
+  overflow: hidden;
+  width: 100%;
+  max-height: 0;
+  box-sizing: border-box;
+  transition: max-height .3s ease-in-out 0ms;
+}
+
+.site-navigation:hover {
+  color: rgba(0, 0, 0, 0.4);
+  border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
+}
+
+.site-navigation:hover>.sub {
+  max-height: 1500px;
+  box-shadow: 0 2px 6px 0 rgba(0, 0, 0, .1);
+  transition: max-height 1s ease-in-out .2s;
+}
+
+.nav-navigation:has(.site-navigation:hover) {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+nav-navigation::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 6px 6px 12px rgba(0, 0, 0, .3);
+  pointer-events: none;
+}
+
+.nav-navigation {
+  border-top-left-radius: var(--bs-border-radius);
+  border-top-right-radius: var(--bs-border-radius);
+  border-bottom-left-radius: var(--bs-border-radius);
+  border-bottom-right-radius: var(--bs-border-radius);
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.bg-laranja {
+  background-color: #f19c09;
+}
+
+.sub>div {
+  color: #ffffff;
+  padding: 1.5rem;
+}
+
+.rd-color {
+  color: #324e9c !important;
+}
+
+.box {
+  border: .3rem solid #1d3e87;
+  box-shadow: 0 0 0 .1rem #fff7ba;
+}
+
+.container-linha {
+  display: flex;
+  align-items: center;
+  /* centraliza vertical */
+}
+
+.linha-vertical {
+  width: 1px;
+  height: 80%;
+  background: #ccc;
+}
+
+.fs-oferta {
+  font-size: .8rem;
+}
+</style>
