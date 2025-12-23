@@ -1,7 +1,7 @@
 <template>
   <div class="container-fluid pt-4 position-relative">
     <IconList data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample"
-      class="position-absolute d-md-none bg-laranja rounded text-light top-0 end-0 me-5 mt-2" width="2rem"
+      class="position-absolute d-lg-none bg-laranja rounded text-light top-0 end-0 me-5 mt-2" width="2rem"
       height="2rem" />
 
     <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
@@ -103,7 +103,7 @@
       <img src="@/assets/IG_BSB_H.svg">
     </div>
 
-    <div class="row d-none d-md-flex justify-content-center">
+    <div class="row d-none d-lg-flex justify-content-center">
       <div class="col-10 bg-laranja position-relative nav-navigation d-flex justify-content-around p-2">
 
         <div class="site-navigation">
@@ -160,45 +160,49 @@
     </div>
 
     <div class="row justify-content-center mt-4">
-      <div class="col-11 col-md-7">
-        <Banner :src="IG_BSB_PAO" titulo="REUNIÕES" class_img="w-100"
+      <div class="col-11 col-lg-10">
+        <div class="d-lg-flex">
+          <Banner :src="IG_BSB_PAO" titulo="REUNIÕES" class="width-img-lg me-lg-2"
           conteudo="Acontecem todos os finais de semana, com início às 19h30 aos sábados e às 9h30 aos domingos." />
-      </div>
-      <div class="col-11 col-md-3">
-        <Banner :src="IG_BSB_REUNIÃO" titulo="AGENDA ESPECIAL" class_img="w-100"
-          conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
-        <Banner :src="IG_BSB_JOVEM" titulo="CEAPE EM CAMPO" class_img="w-100"
-          conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
-      </div>
+          <div class="width-img-md ms-lg-1">
+            <Banner :src="IG_BSB_REUNIÃO" titulo="AGENDA ESPECIAL"
+              conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
+            <Banner :src="IG_BSB_JOVEM" titulo="CEAPE EM CAMPO"
+              conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
+          </div>
+        </div>
+      </div>      
     </div>
-    <div class="row justify-content-center mt-4">
-      <div class="col-11 col-md-10">
-        <div class="d-md-flex justify-content-around">
-          <Banner :src="IG_BSB_REUNIÃO" titulo="IMERSÃO DIÁRIA" class_img="h-75 w-100" class="px-md-3"
+
+    <div class="row justify-content-center">
+      <div class="col-11 col-lg-10">
+        <div class="d-lg-flex justify-content-between">
+           <!-- justify-content-around -->
+          <Banner :src="IG_BSB_IMERSAO" titulo="IMERSÃO DIÁRIA" class="width-img-md me-lg-1"
             conteudo="Receba a direção da palavra profética do dia" />
-          <Banner :src="IG_BSB_ADOLA" titulo="CASA DE ADOLESCENTES" class_img="h-75 w-100" class="px-md-3"
+          <Banner :src="IG_BSB_ADOLA" titulo="CASA DE ADOLESCENTES" class="width-img-md mx-lg-2"
             conteudo="Jovens consagrados ao Senhor" />
-          <Banner :src="IG_BSB_REUNIÃO" titulo="RODA DE LEITURA" class_img="h-75 w-100" class="px-md-3"
+          <Banner :src="IG_BSB_LEITURA" titulo="RODA DE LEITURA" class="width-img-md ms-lg-1"
             conteudo="Participe da leitura de livros que conduzem a Vida" />
         </div>
       </div>
     </div>
     <div class="row justify-content-center mt-4">
-      <div class="col-11 col-md-10 p-3 rounded-5" style="background-color: #082d50 !important;">
+      <div class="col-11 col-lg-10 p-3 rounded-5" style="background-color: #082d50 !important;">
         <a href="https://www.institutovidaparatodos.org.br"
-          class="link-underline link-underline-opacity-0 align-items-center d-md-flex justify-content-evenly bold fs-5"
+          class="link-underline link-underline-opacity-0 align-items-center d-lg-flex justify-content-evenly bold fs-5"
           target="_blank" rel="noopener noreferrer">
-          <img class="d-block m-auto m-md-0" src="@/assets/ivpt.webp" alt="...">
-          <span class="d-block text-center mt-1 mt-md-0" style="color: #66dae8;">Saiba mais sobre a obra do Senhor em
+          <img class="d-block m-auto m-lg-0" src="@/assets/ivpt.webp" alt="...">
+          <span class="d-block text-center mt-1 mt-lg-0" style="color: #66dae8;">Saiba mais sobre a obra do Senhor em
             toda a Terra</span>
         </a>
       </div>
     </div>
     <div class="row justify-content-center mt-4 py-3" style="background-color: #324e9c;">
-      <div class="col-11 col-md-10">
-        <div class="d-block m-auto d-md-flex justify-content-evenly w-100 text-light">
-          <div class="w-md-50 d-flex align-items-center">
-            <img src="@/assets/QR_CODE_PIX.webp" class="rounded ms-md-5 box" width="125rem" height="125rem">
+      <div class="col-11 col-lg-10">
+        <div class="d-block m-auto d-lg-flex justify-content-evenly w-100 text-light">
+          <div class="w-lg-50 d-flex align-items-center">
+            <img src="@/assets/QR_CODE_PIX.webp" class="rounded ms-lg-5 box" width="125rem" height="125rem">
             <div class="align-content-center ms-4">
               <div class="bold fs-5">Ofertas:</div>
               <div class="fs-oferta"><span class="bold">Instituição:</span> 403 - Banco Cora SCFI</div>
@@ -208,13 +212,13 @@
             </div>
           </div>
 
-          <div class="d-none d-md-flex container-linha mx-5">
+          <div class="d-none d-lg-flex container-linha mx-5">
             <div class="linha-vertical"></div>
           </div>
 
-          <div class="w-md-50 mt-4 mt-md-0 d-flex align-items-center">
+          <div class="w-lg-50 mt-4 mt-lg-0 d-flex align-items-center">
             <img src="@/assets/IG_BSB_PB_V.svg" width="150rem">
-            <div class="ps-3 ps-md-5 lh-sm">
+            <div class="ps-3 ps-lg-5 lh-sm">
               <div>
                 SGAS 607 Conj. C, Mód. 48, AV L2 sul
                 Asa sul - Brasília - DF / Cep: 70200-670
@@ -250,7 +254,8 @@ import IG_BSB_REUNIÃO from "@/assets/IG_BSB_REUNIÃO.webp";
 import IG_BSB_ADOLA from "@/assets/IG_BSB_ADOLA.webp";
 import IG_BSB_JOVEM from "@/assets/IG_BSB_JOVEM.webp";
 import IG_BSB_PAO from "@/assets/IG_BSB_PAO.webp";
-import IG_BSB_PB_V from "@/assets/IG_BSB_PB_V.svg";
+import IG_BSB_IMERSAO from "@/assets/IG_BSB_IMERSAO.webp";
+import IG_BSB_LEITURA from "@/assets/IG_BSB_LEITURA.webp";
 </script>
 
 <style>
@@ -342,5 +347,19 @@ nav-navigation::before {
 
 .fs-oferta {
   font-size: .8rem;
+}
+
+@media (min-width: 992px) {
+  .lg {
+    width: 32%;
+  }
+
+  .width-img-md {
+    width: 33.33%;
+  }
+
+  .width-img-lg {
+    width: 66.66%;
+  }
 }
 </style>

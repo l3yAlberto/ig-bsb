@@ -1,6 +1,6 @@
 <template>
   <div class="banner">
-    <img :src class="rounded d-block" :class="class_img" alt="...">
+    <img :src class="rounded d-block" :class="class_img" alt="..." :height :width >
     <div class="badge-banner d-inline">{{ titulo }}</div>
     <p class="bold">{{ conteudo }}</p>
   </div>
@@ -8,6 +8,8 @@
 
 <script lang="ts" setup>
 const props = defineProps<{
+  height?: string;
+  width?: string;
   src: string;
   titulo: string;
   conteudo: string;
@@ -17,6 +19,8 @@ const props = defineProps<{
 
 <style lang="css">
 .banner img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
 
