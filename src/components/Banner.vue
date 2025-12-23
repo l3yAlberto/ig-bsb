@@ -1,6 +1,6 @@
 <template>
   <div class="banner">
-    <img src="@/assets/IMG.webp" class="rounded d-block" :class="class_img" alt="...">
+    <img :src class="rounded d-block" :class="class_img" alt="...">
     <div class="badge-banner d-inline">{{ titulo }}</div>
     <p class="bold">{{ conteudo }}</p>
   </div>
@@ -8,6 +8,7 @@
 
 <script lang="ts" setup>
 const props = defineProps<{
+  src: string;
   titulo: string;
   conteudo: string;
   class_img?: string;
@@ -15,6 +16,10 @@ const props = defineProps<{
 </script>
 
 <style lang="css">
+.banner img {
+  object-fit: cover;
+}
+
 .badge-banner {
   font-size: .8em;
   background-color: #324e9d;
