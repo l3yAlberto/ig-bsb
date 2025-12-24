@@ -163,21 +163,21 @@
       <div class="col-11 col-lg-10">
         <div class="d-lg-flex">
           <Banner :src="IG_BSB_PAO" titulo="REUNIÕES" class="width-img-lg me-lg-2"
-          conteudo="Acontecem todos os finais de semana, com início às 19h30 aos sábados e às 9h30 aos domingos." />
+            conteudo="Acontecem todos os finais de semana, com início às 19h30 aos sábados e às 9h30 aos domingos." />
           <div class="width-img-md ms-lg-1">
             <Banner :src="IG_BSB_REUNIÃO" titulo="AGENDA ESPECIAL"
               conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
-            <Banner :src="IG_BSB_JOVEM" titulo="CEAPE EM CAMPO"
-              conteudo="A Conferência da Região 1 acontecerá no Local de Reuniões de Brasília, nos dias 25 e 26 de outubro" />
+            <Banner :src="IG_BSB_CEAPE" titulo="CEAPE EM CAMPO"
+              conteudo="Centro de Aperfeiçoamento para Propagação do Evangelho" />
           </div>
         </div>
-      </div>      
+      </div>
     </div>
 
     <div class="row justify-content-center">
       <div class="col-11 col-lg-10">
         <div class="d-lg-flex justify-content-between">
-           <!-- justify-content-around -->
+          <!-- justify-content-around -->
           <Banner :src="IG_BSB_IMERSAO" titulo="IMERSÃO DIÁRIA" class="width-img-md me-lg-1"
             conteudo="Receba a direção da palavra profética do dia" />
           <Banner :src="IG_BSB_ADOLA" titulo="CASA DE ADOLESCENTES" class="width-img-md mx-lg-2"
@@ -256,6 +256,7 @@ import IG_BSB_JOVEM from "@/assets/IG_BSB_JOVEM.webp";
 import IG_BSB_PAO from "@/assets/IG_BSB_PAO.webp";
 import IG_BSB_IMERSAO from "@/assets/IG_BSB_IMERSAO.webp";
 import IG_BSB_LEITURA from "@/assets/IG_BSB_LEITURA.webp";
+import IG_BSB_CEAPE from "@/assets/IG_BSB_CEAPE.webp";
 </script>
 
 <style>
