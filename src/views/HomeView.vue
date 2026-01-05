@@ -231,7 +231,7 @@
                     class="text-decoration-none align-content-center me-3">
                     <IconYoutube width="2rem" height="2rem" />
                   </a>
-                  <a href="https://www.youtube.com/@IgrejaemBrasilia1" target="_blank"
+                  <a href="https://www.instagram.com/igrejaembrasilia" target="_blank"
                     class="text-decoration-none align-content-center">
                     <IconInstagram width="1.5rem" height="1.5rem" />
                   </a>
